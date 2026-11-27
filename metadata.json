@@ -1,0 +1,16 @@
+{
+  "name": "Due Tomorrow",
+  "symbol": "DUE",
+  "description": "Due Tomorrow ($DUE) is a Solana meme coin about the universal art of putting things off until tomorrow. It’s a community joke and collectible, not a promise of profit or a claim on a project or business.",
+  "image": "https://raw.githubusercontent.com/pjwever08/due-tomorrow-metadata/main/possum.png",
+  "attributes": [
+    {
+      "trait_type": "Mascot",
+      "value": "Sleepy opossum"
+    },
+    {
+      "trait_type": "Network",
+      "value": "Solana"
+    }
+  ]
+}
